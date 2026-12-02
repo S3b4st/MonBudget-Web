@@ -3503,6 +3503,8 @@ main[b-ap79ptrj4e] {
 .provision-history-details strong[b-0yqpdaarho] { color:#334155; }
 .provision-history-details small[b-0yqpdaarho] { overflow-wrap:anywhere; line-height:1.35; }
 .provision-archived-label[b-0yqpdaarho] { color:#8a5a00; font-weight:650; }
+.provision-suspended-label[b-0yqpdaarho] { color:var(--mb-danger); font-weight:650; }
+.provision-suspended-amount[b-0yqpdaarho] { text-decoration:line-through; opacity:.65; }
 .provision-history-type[b-0yqpdaarho] { align-self:center; padding:.25rem .55rem; border-radius:999px; font-size:.75rem; font-weight:700; white-space:nowrap; }
 .contribution-type[b-0yqpdaarho] { background:#e9f7ef; color:#18794e; }
 .payment-type[b-0yqpdaarho] { background:#fff0ee; color:#a52a20; }
