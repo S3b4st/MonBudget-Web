@@ -1,4 +1,4 @@
-/* Manifest version: COpGdr9C */
+/* Manifest version: zowxUokU */
 // Offline shell for the published Blazor WebAssembly PWA.
 self.importScripts('./service-worker-assets.js');
 
