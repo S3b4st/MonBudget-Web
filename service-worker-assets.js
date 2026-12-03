@@ -1,5 +1,5 @@
 self.assetsManifest = {
-  "version": "US2GZTMS",
+  "version": "COpGdr9C",
   "assets": [
     {
       "hash": "sha256-+Ih/b6GE/mtknlwUInFqsleT5zUp321gi33DJler8ck=",
@@ -310,16 +310,16 @@ self.assetsManifest = {
       "url": "_framework/Microsoft.JSInterop.WebAssembly.5ql0ra5mpq.wasm"
     },
     {
-      "hash": "sha256-e9PABHnR6c5xOyyoYVYKpLwA1et0EPvGaFroPt4OYeI=",
-      "url": "_framework/MonBudget.Core.zeara7e7wz.wasm"
+      "hash": "sha256-OjTF+wu2BIsKdP42JlYFpEZ8RvJtpUchK6ivxeO6/FE=",
+      "url": "_framework/MonBudget.Core.agvkcbwzxq.wasm"
     },
     {
-      "hash": "sha256-7nFX/AhRLq/r5lGnBb1tUeSrWT7r+CHwEybiGldEW6c=",
-      "url": "_framework/MonBudget.UI.eltdztehcm.wasm"
+      "hash": "sha256-wOc6xgqO5ThJTayOrv6DKrNP5kWcfNFO3eZSZpmgux0=",
+      "url": "_framework/MonBudget.UI.sxg0ikvuqs.wasm"
     },
     {
-      "hash": "sha256-nRf/Voc8kPLMKhcFwiqSarSXLK2SBY6LkgDpZuPI7CE=",
-      "url": "_framework/MonBudget.Web.fxjmq4bdto.wasm"
+      "hash": "sha256-maOy0oBRfO8li6XqAwg+X8p4chFcZRH2No/lznLXfsg=",
+      "url": "_framework/MonBudget.Web.hed3pxu20c.wasm"
     },
     {
       "hash": "sha256-ChSvbFTNSbrMEQ4iipc8UIJl08SAB0+iz1FIKPgE5XU=",
@@ -450,7 +450,7 @@ self.assetsManifest = {
       "url": "_framework/blazor.webassembly.js"
     },
     {
-      "hash": "sha256-/dlL7egOP4/BQfFPWuYXl7ERe2rBU9kwUzrip2aZvAo=",
+      "hash": "sha256-CdlF5FfithD0XKWIfvVoPIxCWwG4G5+bJN3orO5E5j8=",
       "url": "_framework/dotnet.js"
     },
     {
