@@ -1,8 +1,8 @@
 self.assetsManifest = {
-  "version": "zowxUokU",
+  "version": "/3iMozkl",
   "assets": [
     {
-      "hash": "sha256-+Ih/b6GE/mtknlwUInFqsleT5zUp321gi33DJler8ck=",
+      "hash": "sha256-s6kVQGfL5n6x0EEsZMGQ0FYQK8/0HgRVO3lkoBqWF80=",
       "url": "MonBudget.Web.styles.css"
     },
     {
@@ -206,8 +206,8 @@ self.assetsManifest = {
       "url": "_content/Blazor-ApexCharts/locales/zh-tw.json"
     },
     {
-      "hash": "sha256-fwcIp0G2Lswr9m/Ut4rJq2wiS9OarJld130l99WpEJc=",
-      "url": "_content/MonBudget.UI/MonBudget.UI.fkqonhh4bw.bundle.scp.css"
+      "hash": "sha256-fPMx0QQeP3HgtrSwnPPvc8WQPgF91CIKSfMRYN63NZA=",
+      "url": "_content/MonBudget.UI/MonBudget.UI.4wsh0ok7lj.bundle.scp.css"
     },
     {
       "hash": "sha256-TT+Z6L+NCXPe8eM8X3SeFA53DNtY9DxRXYeOS6sk2q4=",
@@ -310,16 +310,16 @@ self.assetsManifest = {
       "url": "_framework/Microsoft.JSInterop.WebAssembly.5ql0ra5mpq.wasm"
     },
     {
-      "hash": "sha256-U3IPmxhZel3OX+9kCLzVqYMfXE4rbJUHoKKfR8xKa1s=",
-      "url": "_framework/MonBudget.Core.lafhe60q36.wasm"
+      "hash": "sha256-bPdt8iSsYavo7rJxSokCuLZqd6oQj46ElKHICjBz8vI=",
+      "url": "_framework/MonBudget.Core.on0ppc9p4o.wasm"
     },
     {
-      "hash": "sha256-KY7rECZiODhuPTzn+QHMNBmSP5sG2bsRRnZy4bsB4Ls=",
-      "url": "_framework/MonBudget.UI.9ooly7cuuv.wasm"
+      "hash": "sha256-a4gj1fh++vKofVpDhlF+Pki7kmo3ZH0V1ZqwPufo8Hc=",
+      "url": "_framework/MonBudget.UI.xpfstbjfcj.wasm"
     },
     {
-      "hash": "sha256-6duFaVvO1HIs3mZNfzaeEYPS6yRY0H1qJNPA1RM+E9M=",
-      "url": "_framework/MonBudget.Web.dr92a15gya.wasm"
+      "hash": "sha256-zj+atO1Y2grrtoS9Q1hQf7Ig2OXph4bvoljVfcDm9vY=",
+      "url": "_framework/MonBudget.Web.2wr4ya59da.wasm"
     },
     {
       "hash": "sha256-ChSvbFTNSbrMEQ4iipc8UIJl08SAB0+iz1FIKPgE5XU=",
@@ -450,7 +450,7 @@ self.assetsManifest = {
       "url": "_framework/blazor.webassembly.js"
     },
     {
-      "hash": "sha256-xHPCayBZQnpZjy65VX1vqdU13+0DHiW8SGD/LBawfwM=",
+      "hash": "sha256-H6sjyhU6SLDj55/Pttru6r7OAadrPIu6qsqvhBuNs3E=",
       "url": "_framework/dotnet.js"
     },
     {
