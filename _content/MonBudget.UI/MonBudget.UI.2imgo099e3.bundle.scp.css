@@ -2173,12 +2173,14 @@ main[b-ap79ptrj4e] {
 .movement-description[b-fpgv12793q] { display:grid; min-width:0; gap:.15rem; }
 .movement-description strong[b-fpgv12793q] { color:var(--mb-text); }
 .movement-description span[b-fpgv12793q] { color:var(--mb-text-muted); font-size:.85rem; overflow-wrap:anywhere; line-height:1.35; }
+.savings-suspended-label[b-fpgv12793q] { color:var(--mb-danger); font-size:.78rem; font-weight:650; }
 .movement-kind[b-fpgv12793q] { justify-self:start; padding:.25rem .55rem; border-radius:999px; font-size:.75rem; font-weight:650; white-space:nowrap; }
 .movement-kind.contribution[b-fpgv12793q] { background:var(--mb-success-surface); color:var(--mb-success); }
 .movement-kind.withdrawal[b-fpgv12793q] { background:var(--mb-danger-surface); color:var(--mb-danger); }
 .movement-amount[b-fpgv12793q] { white-space:nowrap; }
 .contribution-amount[b-fpgv12793q] { color:var(--mb-success); }
 .withdrawal-amount[b-fpgv12793q] { color:var(--mb-danger); }
+.savings-suspended-amount[b-fpgv12793q] { text-decoration:line-through; opacity:.65; }
 .savings-history .savings-actions[b-fpgv12793q] { justify-content:flex-end; }
 
 @media(max-width:900px) {
